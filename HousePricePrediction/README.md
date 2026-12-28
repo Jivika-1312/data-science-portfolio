@@ -19,13 +19,13 @@ This project focuses on analyzing housing data and predicting house prices based
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
 
 ## Model & Results
-- **Model Used:** [Your model]
-- **RMSE:** [Your result]
-- **R² Score:** [Your result]
+- **Model Used:** Ridge
+- **RMSE:** 0.1264
+- **R² Score:** 0.9142
 
 ## Files
-- `House_Price_Prediction.ipynb` – Complete analysis and prediction workflow.
+- `House_Prediction.ipynb` – Complete analysis and prediction workflow.
 
 ## Dataset Source
 
-[Add your dataset source here.]
+(https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques/data)
