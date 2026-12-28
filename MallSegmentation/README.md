@@ -18,9 +18,8 @@ This project focuses on grouping mall customers into different segments based on
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
 
 ## Model & Results
-- **Algorithm Used:** [Your algorithm]
-- **Number of Clusters:** [Your result]
-- **Evaluation Metric:** [Your result, if calculated]
+- **Algorithm Used:** KMeans
+- **Evaluation Metric:** 0.5546 - silhouette_score
 
 ## Files
 - `Mall_Customer_Segmentation.ipynb` – Complete customer segmentation analysis.
