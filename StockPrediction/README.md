@@ -26,5 +26,4 @@ Python, Pandas, NumPy, Matplotlib, Scikit-learn.
 - `Stock_Prediction.ipynb` – Complete analysis and prediction workflow.
 
 ## Dataset Source
-
-[Add your dataset source here.]
+`RELIANCE.csv`
