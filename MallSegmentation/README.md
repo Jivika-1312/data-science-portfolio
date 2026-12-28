@@ -22,7 +22,7 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
 - **Evaluation Metric:** 0.5546 - silhouette_score
 
 ## Files
-- `Mall_Customer_Segmentation.ipynb` – Complete customer segmentation analysis.
+- `MallSegementation.ipynb` – Complete customer segmentation analysis.
 
 ## Dataset Source
 
