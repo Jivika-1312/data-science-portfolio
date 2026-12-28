@@ -23,7 +23,7 @@ Python, Pandas, NumPy, Matplotlib, Scikit-learn.
 - **R² Score:** [Your result, if applicable]
 
 ## Files
-- `Stock_Prediction.ipynb` – Complete analysis and prediction workflow.
+- `StockPredictor.ipynb` – Complete analysis and prediction workflow.
 
 ## Dataset Source
 `RELIANCE.csv`
