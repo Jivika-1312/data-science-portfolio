@@ -18,15 +18,10 @@ This project focuses on identifying potentially fraudulent transactions using ma
 
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn.
 
-## Model & Results
-- **Model Used:** [Your model]
-- **Precision:** [Your result]
-- **Recall:** [Your result]
-- **F1-Score:** [Your result]
 
 ## Files
-- `Fraud_Detection.ipynb` – Complete analysis and fraud detection workflow.
+- `FraudDetectionSystem.ipynb` – Complete analysis and fraud detection workflow.
 
 ## Dataset Source
 
-[Add your dataset source here.]
+(https://www.kaggle.com/datasets/ealaxi/paysim1)
