@@ -18,9 +18,18 @@ This project focuses on analyzing historical stock market data and predicting st
 Python, Pandas, NumPy, Matplotlib, Scikit-learn.
 
 ## Model & Results
-- **Model Used:** [Your model]
-- **RMSE:** [Your result]
-- **R² Score:** [Your result, if applicable]
+- **Model Used:** linear regression
+- **RMSE:** 29.6931
+- **R² Score:** 99.29%
+
+** Results & Observations***
+
+The Linear Regression model achieved an R² score of 99.29%. However, the baseline model performed slightly better with 99.41%.
+
+This suggests that the high R² is largely due to the strong correlation between consecutive stock prices rather than significant predictive improvements.
+
+**Conclusion:** 
+Further feature engineering and experimentation with time-series models are needed to improve actual prediction performance.**
 
 ## Files
 - `StockPredictor.ipynb` – Complete analysis and prediction workflow.
